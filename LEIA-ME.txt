@@ -1,0 +1,6 @@
+GymRank (Kotlin + Jetpack Compose) - gerar o APK
+1. Apague os arquivos antigos do repositorio (projeto Capacitor) e envie TODO o conteudo desta pasta, inclusive .github.
+2. Aba Actions > Build APK > aguarde ~6 min.
+3. Baixe "gymrank-apk" em Artifacts e instale o app-debug.apk no celular.
+Estrutura: app/src/main/java/com/gymrank/app (Model.kt, GymViewModel.kt, Theme.kt, Screens.kt, MainActivity.kt)
+Dados ficam locais; amigos do lobby sao simulados ate ligarmos o servidor.
